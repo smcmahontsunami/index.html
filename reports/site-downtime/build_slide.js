@@ -76,7 +76,7 @@ const last = n => (n || "").trim().split(/\s+/).slice(-1)[0];
 const dRows = dnames.map(d => ({ label: `D${d.split(" ")[1]}${DATA.managers[d] ? ` · ${last(DATA.managers[d])}` : ""}`, h: +((dist[d]?.m || 0) / 60).toFixed(1),
   a: ytdAvg(d) == null ? null : +(ytdAvg(d) / 60).toFixed(1) }))
   .sort((a, b) => b.h - a.h || (b.a || 0) - (a.a || 0));
-const withAvg = dRows.some(r => r.a != null);
+const withAvg = false; // YTD avg by district is shown on the page only, not on the slide chart
 const cRows = Object.entries(cat).map(([c, v]) => ({ label: c, h: +(v.m / 60).toFixed(1) })).sort((a, b) => b.h - a.h);
 
 const cy = 2.85, ch = 3.95;

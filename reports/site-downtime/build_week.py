@@ -34,7 +34,7 @@ CATEGORIES = [  # first match wins; equipment before staffing so "rollers ... on
     ("IT / controls", r"connectivity|devices offline|(?<!mis)communicat|internet|network|control panel|send station"
                       r"|\bpos\b|\bapp\b|ipad|tablet|kiosk|password|controller|sonny.?s controls?"
                       r"|\btcs\b|tunnel watch|photo ?eyes?|enter switch|logic card|tunnel master|plate reader|\bamp\b"),
-    ("Conveyor / chain", r"chain|sprocket|conveyor|\btrack\b|\brollers?\b|take.?up|kick.?up|roller.?up"),
+    ("Conveyor / chain", r"chain(?![^.]{0,25}\bdoor)|sprocket|conveyor|\btrack\b|\brollers?\b|take.?up|kick.?up|roller.?up"),
     ("Hydraulic", r"hydraulic|power pack|\bhose"),
     ("Air system", r"compressor|air shock|no air|air pressure|air leak"),
     ("Tunnel equipment", r"\bwraps?\b|top brush|mitter|tire shine|blower|omni"),

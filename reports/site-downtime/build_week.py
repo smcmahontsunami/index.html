@@ -41,12 +41,12 @@ CATEGORIES = [  # first match wins; equipment before staffing so "rollers ... on
     ("Air system", r"compressor|air shock|no air|air pressure|air leak"),
     ("Tunnel equipment", r"\bwraps?\b|top brush|mitter|tire shine|blower|omni"),
     ("Electrical", r"loud pop|breaker|transformer|electrical|blown fuse|\bvfd\b"),
-    ("Water / chemical", r"water|chemical|back ?flow|\bncs\b|change ?over"),
+    ("Water / chemical", r"water|\bpipe|chemical|back ?flow|\bncs\b|change ?over"),
     ("Pit / drainage", r"\bpit\b|sump|drain"),
     ("Doors / property", r"parking lot|lot repair|air ?lift door|overhead door|\bdoors?\b|\broof\b"),
     ("Staffing", r"staff|associate|walk ?off|\blate\b|running late|one person|only one|1 man|nc/ns|no.?show"
                  r"|no call|did ?n.?o?t show|didn.t show|coverage|solo|call(ed|s)? ?off|new hire|opener"
-                 r"|attendance|not shown up|has not shown|one employee|1 person|single associate"),
+                 r"|attendance|not shown up|has not shown|one employee|1 person|single associate|\bflu\b|\bsick\b"),
 ]
 
 # Reviewer corrections (corrections.json next to this script).
